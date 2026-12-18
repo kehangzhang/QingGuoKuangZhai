@@ -160,11 +160,33 @@ python scripts/build_leaderboard.py   # 生成 leaderboard.html
 
 ## 6. 示范：Claude Conjectures · Genome Gazing 270 条
 
-数据来源：[conjectures.claude.com/genome-gazing](https://conjectures.claude.com/genome-gazing)（抓取于 2026-12-18；4 条 Experimentally supported、18 条 Being tested、248 条开放）。
+数据来源：[conjectures.claude.com/genome-gazing](https://conjectures.claude.com/genome-gazing)（抓取于 2026-12-18；4 条 Experimentally supported、18 条 Being tested、248 条开放）。**6 个评分智能体 × 45 条并行评分 + 1 个独立审计智能体复核**，`score.py --anchors` 全量校验通过。
 
-- 交互榜单：[`leaderboard.html`](./leaderboard.html)
+### 结果速览
+
+- **270 条全部完成八维评分**：青果指数 ITI 均值 **48.1**、中位 **47.5**、区间 **19.3–77.9**；熟度指数 CTI 均值 **55.4**。
+- **果档**：🍈 榴莲果 2 · 🍉 西瓜果 3 · 🍎 苹果果 11 · 🍊 橘子果 59 · 🍓 草莓果 89 · 🍒 樱桃果 89 · 🍏 小青果 15 · 🍃 嫩叶果 1 · 🌱 种子果 1；**没有一条达到 💥 地球爆炸果（ITI≥85）**。
+- **行动优先级**：P0 立刻抢收 5 条 · P1 优先验证 41 条 · P2 跟踪观察 156 条 · P3 归档备查 68 条。
+- **状态与重要性**：已熟 4 条 ITI 均值 55.6、转色中 18 条 49.2、青果 248 条 47.9——官方验证资源并非只押注 ITI 最高的条目（#32 Ebg 底物已熟但 ITI 仅 35.3）。
+- **审计**：独立审计智能体复核 Top 25、Bottom 12、5 类极端组合与批间漂移，仅修改 1 处（#38 人类健康相关性 H：8→6）；并提示 batch5 / batch3 尺度偏严，Top 25 边界（ITI 56–59）有 ±2–3 分不确定度，详见 [`docs/audit_report.md`](./docs/audit_report.md)。
+
+### Top 5
+
+| 排名 | 条目 | 果档 | ITI | CTI | 优先级 | 一句话理由 |
+|---:|---|---|---:|---:|---|---|
+| 1 | **#31** 噬菌体 FRIDGE 核酸酶：短 RNA 引导切 8 bp 位点（已实验支持） | 🍈 榴莲果 | 77.9 | 96.0 | P0 | 平台型编辑新工具（A10/L10）且已获实验支持（E10） |
+| 2 | **#321** 端粒酶 TERT + RNA 模板成对搭乘移动元件 | 🍈 榴莲果 | 77.3 | 64.0 | P1 | 把端粒酶从看家基因变成可水平流动的模块 |
+| 3 | **#26** 人细胞把 RNase L 切开的 mRNA 重连并翻译 | 🍉 西瓜果 | 73.0 | 64.0 | P1 | 抗病毒免疫 → 肿瘤新抗原的桥梁（H8/A8） |
+| 4 | **#4** 土壤细菌把有义密码子 GAA 读作第 23 种氨基酸 | 🍉 西瓜果 | 72.3 | 74.0 | P0 | 改写遗传密码教科书（S10/N10），但仅土壤细菌 |
+| 5 | **#81** 分化 AspRS 使细菌翻译含 11–20 个终止密码子的基因 | 🍉 西瓜果 | 70.1 | 64.0 | P1 | 遗传密码可塑性新机制（S10/N9/L8） |
+
+### 文件
+
+- 交互榜单（可搜索、按果档/状态/优先级/主题筛选、按任一维度排序、点击展开八维详情）：[`leaderboard.html`](./leaderboard.html)
 - 完整评分表：[`docs/scores_genome_gazing.csv`](./docs/scores_genome_gazing.csv)
-- 方法与解读：[`docs/scoring_report.md`](./docs/scoring_report.md)
+- 方法与解读（分布、Top 20、单项榜首、审计记录）：[`docs/scoring_report.md`](./docs/scoring_report.md)
+- 独立审计报告：[`docs/audit_report.md`](./docs/audit_report.md)
+- 原始八维分数与理由：[`skills/qingguo-kuangzhai/data/scores_genome_gazing.json`](./skills/qingguo-kuangzhai/data/scores_genome_gazing.json)
 
 > 评分是“如果成立”的启发式条件重要性判断，不是事实验证、不是同行评审、不是资助/投资/医疗建议，也不预测任何猜想为真。完整口径见 [`references/legal_disclaimers.md`](./skills/qingguo-kuangzhai/references/legal_disclaimers.md)。
 

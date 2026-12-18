@@ -1,0 +1,18 @@
+QingGuoKuangZhai（青果狂摘）· 生物猜想“如果验证”重要性评估 Skill
+Copyright (c) 2026 kehangzhang and QingGuoKuangZhai contributors
+
+本仓库致谢并受以下开源项目启发：
+  XiaoGuoKuangZhai（《小果狂摘》）
+  https://github.com/CappuChira/XiaoGuoKuangZhai
+  Copyright (c) 2026 XiaoGuoKuangZhai Contributors
+  License: MIT
+
+借鉴范围：
+  - 果档（水果档位）趣味化外衣与“版本页眉 + 强制免责声明”的输出纪律；
+  - 跨平台 Agent Skill 的目录组织与安装脚本约定（install.py 的目标平台路径）。
+独立创作范围：
+  - 面向“未验证生物学猜想”的八维评分体系（S/A/P/N/E/T/L/H）、锚点条目（12 条）、
+    青果指数 ITI 与熟度指数 CTI 的公式及权重、果档阈值、P0–P3 行动优先级规则；
+  - 多智能体分批评分 + 独立审计协议（references/multi_agent_protocol.md）；
+  - score.py 校验/合成脚本、Leaderboard 生成脚本、Genome Gazing 270 条评分与榜单。
+两套评分体系的对象与公式不同，分数不可互相换算。

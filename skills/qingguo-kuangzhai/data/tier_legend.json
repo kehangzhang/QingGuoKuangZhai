@@ -1,0 +1,12 @@
+[
+ {"code":"tier-10","emoji":"💥","name":"地球爆炸果","lo":85,"desc":"改写教科书/学科范式"},
+ {"code":"tier-09","emoji":"🍈","name":"榴莲果","lo":77,"desc":"跨领域突破，影响持久"},
+ {"code":"tier-08","emoji":"🍉","name":"西瓜果","lo":69,"desc":"分支里程碑，大开大合"},
+ {"code":"tier-07","emoji":"🍎","name":"苹果果","lo":61,"desc":"领域级重要成果"},
+ {"code":"tier-06","emoji":"🍊","name":"橘子果","lo":53,"desc":"优质专业成果"},
+ {"code":"tier-05","emoji":"🍓","name":"草莓果","lo":45,"desc":"值得关注的专门发现"},
+ {"code":"tier-04","emoji":"🍒","name":"樱桃果","lo":37,"desc":"小而完整的专门贡献"},
+ {"code":"tier-03","emoji":"🍏","name":"小青果","lo":29,"desc":"小修正 / 新成员"},
+ {"code":"tier-02","emoji":"🍃","name":"嫩叶果","lo":21,"desc":"很小的扩展"},
+ {"code":"tier-01","emoji":"🌱","name":"种子果","lo":0,"desc":"注释级观察 / 趣闻"}
+]
